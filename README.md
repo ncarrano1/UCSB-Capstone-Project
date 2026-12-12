@@ -1,7 +1,7 @@
 # VIPER — Visual & Infrared Position Estimation for Reconnaissance
 
 **UCSB Engineering Capstone 2026 · Sponsored by Teledyne FLIR**
-**1st place, Excellence in Multidisciplinary Engineering — UCSB Capstone Expo**
+**· 1st place, Excellence in Multidisciplinary Engineering — UCSB Capstone Expo**
 
 VIPER is a low-cost, lightweight drone payload that gives search-and-rescue drones two things they usually lack: **infrared imaging** for night operation and **GPS-denied navigation**. It fuses IMU data with visual and infrared camera frames using VIO-SLAM (visual-inertial odometry with simultaneous localization and mapping) to estimate the drone's position and orientation without GPS.
 
